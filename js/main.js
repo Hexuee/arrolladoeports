@@ -1,10 +1,9 @@
-/* ITC-C506 ePortfolio - behavior (plain JavaScript, no libraries) */
 (function () {
   'use strict';
   var rm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (s) { return document.querySelector(s); };
 
-  /* 1. Falling sakura petals */
+
   var petals = $('.petals');
   if (petals && !rm) {
     for (var i = 0; i < 20; i++) {
@@ -19,7 +18,7 @@
     }
   }
 
-  /* 2. Sparkle burst around a clicked element */
+ 
   function burst(el) {
     if (rm) return;
     var r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
@@ -35,7 +34,6 @@
     }
   }
 
-  /* 3. Hero parallax (hills move at different speeds) */
   var layers = document.querySelectorAll('.layer'), ticking = false;
   if (layers.length && !rm) {
     addEventListener('scroll', function () {
@@ -51,7 +49,6 @@
     }, { passive: true });
   }
 
-  /* 4. About me flow: "Get to know me" -> box -> "My deliverables" -> three boxes */
   var knowBtn = $('#knowBtn');
   if (!knowBtn) return;
   var stage = $('#stage'), knowWrap = $('#knowWrap'), aboutBox = $('#aboutBox'), panel = $('#aboutPanel'),
@@ -80,7 +77,6 @@
     setTimeout(function () { delivBox.scrollIntoView({ behavior: rm ? 'auto' : 'smooth', block: 'nearest' }); }, 500);
   });
 
-  /* Coming back from a deliverables page (index.html#deliverables) opens everything at once */
   if (location.hash === '#deliverables') {
     stage.classList.add('instant');
     showAbout(true);
