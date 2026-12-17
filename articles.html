@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Articles | ITC-C506 ePortfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="petals" aria-hidden="true"></div>
+<header class="site"><div class="bar">
+  <a class="brand" href="index.html"><i class="logo" aria-hidden="true"></i>ITC-C506 ePortfolio</a>
+  <nav aria-label="Main"><a href="index.html">Home</a><a href="preliminaries.html">Preliminaries</a><a href="midterm.html">Midterm</a><a href="final-term.html">Final Term</a><a href="articles.html" aria-current="page">Articles</a></nav>
+</div></header>
+<main id="main">
+  <section class="page-hero" aria-labelledby="h-page">
+    <div class="wrap"><span class="tag">ITC-C506 ePortfolio</span><h1 class="ptitle" id="h-page">Articles</h1></div>
+  </section>
+  <div class="wrap">
+    <!-- Article 1 is written. Article 2 is yours to write. -->
+    <div class="simple-box articles" role="region" aria-label="Articles">
+
+      <article id="article-1" aria-labelledby="h-a1">
+        <h2 id="h-a1">The Importance of Predictive Analytics</h2>
+        <p>Every business decision is a bet on the future: how much to stock, whom to target, which customers might leave. Predictive analytics turns those bets into informed estimates. It uses past and present data, statistics, and machine learning to work out what is likely to happen next.</p>
+        <h3>Why businesses rely on it</h3>
+        <ul>
+          <li><strong>Demand and inventory.</strong> Forecasts help a company stock what will sell and avoid waste.</li>
+          <li><strong>Customer retention.</strong> Patterns in behavior can flag customers who may leave, so the team can act early.</li>
+          <li><strong>Risk and fraud.</strong> Unusual transactions stand out when a model knows what normal looks like.</li>
+          <li><strong>Marketing and pricing.</strong> Offers can match what different groups of customers want.</li>
+        </ul>
+        <p>Try the chart. The bars are past sales and the line is a forecast. Change the growth assumption and watch the line and its uncertainty band move.</p>
+        <div class="chart" id="chartbox">
+          <svg id="chart" viewBox="0 0 560 250" role="img" aria-label="Forecast chart"></svg>
+          <label for="rng">Monthly growth assumption: <output id="rv">3</output> units per month</label>
+          <input id="rng" type="range" min="0" max="6" step="0.5" value="3">
+          <p id="read" class="note" aria-live="polite" style="margin:.4rem 0 0"></p>
+        </div>
+        <h3>What I take from this</h3>
+        <p>A forecast is only as good as its data, which is why data management matters. Clean, consistent, well-organized data comes first. A prediction is also a probability, not a promise, so people still need to interpret it with judgment.</p>
+        <p class="note">Reference: Role of Predictive Analytics in Business (assigned reading). [Add author, year and link.]</p>
+      </article>
+
+      <article id="article-2" aria-labelledby="h-a2">
+        <h2 id="h-a2">My Expectations for ITC-C506</h2>
+        <!-- Write your article inside the box below -->
+        <div class="write-area" role="region" aria-label="Article 2 content">
+        <p>I expect this course to strengthen my technical skills at the same time difficult, because of the rule that we have to be or have to speak english always, although this is my first time to be a student of professor raga, i hope i can be more confident while learning this course.</p>
+      </div>
+      </article>
+      
+    </div>
+    <div class="pager"><a class="btn alt" href="index.html">Back to home</a></div>
+  </div>
+</main>
+<footer><div class="wrap"><p>© 2026 Morrissey Quirl D. Arrollado. ITC-C506 ePortfolio.</p></div></footer>
+<script src="js/main.js"></script>
+<script src="js/articles.js"></script>
+</body>
+</html>
