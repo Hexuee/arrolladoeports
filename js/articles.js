@@ -29,7 +29,7 @@
   rng.addEventListener('input', draw);
   draw();
 
-  /* animate the chart when it scrolls into view */
+
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { box.classList.add('in'); io.disconnect(); } });
